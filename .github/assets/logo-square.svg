@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 256 256" role="img">
+<title>github-activity-chart</title>
+<rect width="256" height="256" fill="#fff"/>
+<path d="M39 96H126M39 96C87 96 74 40 119 40H172" fill="none" stroke="#12324c" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="39" cy="96" r="12" fill="white" stroke="#12324c" stroke-width="8"/>
+<circle cx="126" cy="96" r="12" fill="white" stroke="#12324c" stroke-width="8"/>
+<circle cx="107" cy="41" r="12" fill="white" stroke="#12324c" stroke-width="8"/>
+<circle cx="172" cy="40" r="12" fill="#ffa43b" stroke="#12324c" stroke-width="8"/>
+<rect x="24" y="188" width="32" height="38" rx="3" fill="#14528a" stroke="none" stroke-width="0"/>
+<rect x="24" y="149" width="32" height="35" rx="3" fill="#00a693" stroke="none" stroke-width="0"/>
+<rect x="24" y="126" width="32" height="19" rx="3" fill="#ffa43b" stroke="none" stroke-width="0"/>
+<rect x="68" y="176" width="32" height="50" rx="3" fill="#14528a" stroke="none" stroke-width="0"/>
+<rect x="68" y="150" width="32" height="22" rx="3" fill="#00a693" stroke="none" stroke-width="0"/>
+<rect x="68" y="139" width="32" height="7" rx="3" fill="#ffa43b" stroke="none" stroke-width="0"/>
+<rect x="112" y="186" width="32" height="40" rx="3" fill="#14528a" stroke="none" stroke-width="0"/>
+<rect x="112" y="161" width="32" height="21" rx="3" fill="#00a693" stroke="none" stroke-width="0"/>
+<rect x="112" y="125" width="32" height="32" rx="3" fill="#ffa43b" stroke="none" stroke-width="0"/>
+<rect x="156" y="158" width="32" height="68" rx="3" fill="#14528a" stroke="none" stroke-width="0"/>
+<rect x="156" y="110" width="32" height="44" rx="3" fill="#00a693" stroke="none" stroke-width="0"/>
+<rect x="156" y="81" width="32" height="25" rx="3" fill="#ffa43b" stroke="none" stroke-width="0"/>
+<rect x="200" y="132" width="32" height="94" rx="3" fill="#14528a" stroke="none" stroke-width="0"/>
+<rect x="200" y="75" width="32" height="53" rx="3" fill="#00a693" stroke="none" stroke-width="0"/>
+<rect x="200" y="32" width="32" height="39" rx="3" fill="#ffa43b" stroke="none" stroke-width="0"/>
+</svg>
